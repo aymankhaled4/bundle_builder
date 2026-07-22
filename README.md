@@ -48,6 +48,7 @@ src/
     ReviewPanel.tsx
   App.tsx
 public/
+  fonts/                 # self-hosted font files (used via @font-face in index.css)
   images/                # product photos
 ```
 
@@ -81,9 +82,7 @@ public/
   like placeholder values), so exact per-item reverse-engineering was skipped in favor
   of one consistent rule.
 
-## Not finished / known gaps
+## Fonts
 
-- Full responsive fidelity across all breakpoints shown in the reference design is
-  still in progress.
-- Pixel-exact fidelity pass against Figma (colors, spacing, corner radii) is ongoing as
-  final assets get dropped in.
+Self-hosted via `public/fonts/` and loaded with `@font-face` in `src/index.css`,
+matching the typeface used in the Figma design.
