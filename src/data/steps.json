@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cameras",
+    "stepNumber": 1,
+    "title": "Choose your cameras",
+    "icon": "camera",
+    "productIds": [
+      "cam-v4",
+      "cam-pan-v3",
+      "cam-floodlight-v2",
+      "duo-cam-doorbell",
+      "battery-cam-pro"
+    ]
+  },
+  {
+    "id": "plan",
+    "stepNumber": 2,
+    "title": "Choose your plan",
+    "icon": "shield",
+    "productIds": ["plan-cam-unlimited"]
+  },
+  {
+    "id": "sensors",
+    "stepNumber": 3,
+    "title": "Choose your sensors",
+    "icon": "sensor",
+    "productIds": ["sense-motion-sensor", "sense-hub"]
+  },
+  {
+    "id": "protection",
+    "stepNumber": 4,
+    "title": "Add extra protection",
+    "icon": "protection",
+    "productIds": ["microsd-256gb"]
+  }
+]
